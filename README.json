@@ -19,7 +19,7 @@
             "open_issues": 140,
             "owner": "zetbaitsu",
             "repo": "Compressor",
-            "stars": 7230,
+            "stars": 7231,
             "topics": [
               "android",
               "android-library",
@@ -721,11 +721,11 @@
             "id": 97054975,
             "language": null,
             "license": "CC0-1.0",
-            "last_commit": "2026-11-18T02:00:02Z",
-            "open_issues": 1,
+            "last_commit": "2026-11-28T01:26:52Z",
+            "open_issues": 0,
             "owner": "Kristories",
             "repo": "awesome-guidelines",
-            "stars": 11292,
+            "stars": 11293,
             "topics": [
               "awesome",
               "awesome-guidelines",
@@ -756,7 +756,7 @@
             "open_issues": 1,
             "owner": "farizdotid",
             "repo": "DAFTAR-API-LOKAL-INDONESIA",
-            "stars": 5401,
+            "stars": 5402,
             "topics": []
           },
           "first_seen": "2026-08-28T20:26:53.003Z"
@@ -777,7 +777,7 @@
             "open_issues": 4,
             "owner": "sumodirjo",
             "repo": "engineering-blogs",
-            "stars": 1677,
+            "stars": 1676,
             "topics": []
           },
           "first_seen": "2026-08-28T20:26:53.003Z"
@@ -854,7 +854,7 @@
             "open_issues": 1,
             "owner": "screetsec",
             "repo": "Cybersecurity-Indonesia",
-            "stars": 446,
+            "stars": 447,
             "topics": []
           },
           "first_seen": "2026-08-28T20:26:53.003Z"
@@ -1006,10 +1006,10 @@
             "language": "Python",
             "license": "CC-BY-4.0",
             "last_commit": "2026-11-27T01:01:33Z",
-            "open_issues": 118,
+            "open_issues": 123,
             "owner": "EbookFoundation",
             "repo": "free-programming-books",
-            "stars": 402374,
+            "stars": 402396,
             "topics": [
               "books",
               "education",
@@ -1133,7 +1133,7 @@
             "open_issues": 56,
             "owner": "danpros",
             "repo": "htmly",
-            "stars": 1369,
+            "stars": 1368,
             "topics": [
               "blog",
               "blog-engine",
@@ -1648,7 +1648,7 @@
             "open_issues": 2,
             "owner": "stisla",
             "repo": "stisla",
-            "stars": 3760,
+            "stars": 3761,
             "topics": [
               "admin",
               "bootstrap",
@@ -1922,10 +1922,10 @@
             "language": "Go",
             "license": "MIT",
             "last_commit": "2026-10-26T17:20:27Z",
-            "open_issues": 116,
+            "open_issues": 117,
             "owner": "go-shiori",
             "repo": "shiori",
-            "stars": 11885,
+            "stars": 11884,
             "topics": [
               "bookmark-manager",
               "command-line",
@@ -2208,8 +2208,8 @@
             "id": 1295447882,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T17:34:13Z",
-            "open_issues": 69,
+            "last_commit": "2026-11-28T17:12:42Z",
+            "open_issues": 61,
             "owner": "NAEOS-foundation",
             "repo": "naeos",
             "stars": 12,
@@ -2461,7 +2461,7 @@
             "open_issues": 14,
             "owner": "ariya",
             "repo": "phantomjs",
-            "stars": 29408,
+            "stars": 29405,
             "topics": [
               "automation",
               "headless",
@@ -2487,7 +2487,7 @@
             "open_issues": 130,
             "owner": "giscus",
             "repo": "giscus",
-            "stars": 12245,
+            "stars": 12250,
             "topics": [
               "blog",
               "comment-system",
@@ -2519,11 +2519,11 @@
             "id": 3320710,
             "language": "JavaScript",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-26T06:01:26Z",
+            "last_commit": "2026-11-28T05:01:26Z",
             "open_issues": 18,
             "owner": "faisalman",
             "repo": "ua-parser-js",
-            "stars": 10218,
+            "stars": 10219,
             "topics": [
               "analytics",
               "bot-detection",
@@ -2553,7 +2553,7 @@
             "open_issues": 163,
             "owner": "jquery",
             "repo": "esprima",
-            "stars": 7137,
+            "stars": 7138,
             "topics": [
               "ast",
               "ecmascript",
@@ -3662,7 +3662,7 @@
             "open_issues": 0,
             "owner": "BosNaufal",
             "repo": "vue-simple-pwa",
-            "stars": 193,
+            "stars": 194,
             "topics": []
           },
           "first_seen": "2026-08-28T20:26:53.003Z"
@@ -4100,7 +4100,7 @@
             "open_issues": 18,
             "owner": "endymuhardin",
             "repo": "belajarGit",
-            "stars": 181,
+            "stars": 182,
             "topics": []
           },
           "first_seen": "2026-08-28T20:26:53.003Z"
@@ -4957,7 +4957,7 @@
             "open_issues": 0,
             "owner": "azishapidin",
             "repo": "indoregion",
-            "stars": 276,
+            "stars": 277,
             "topics": []
           },
           "first_seen": "2026-08-28T20:26:53.003Z"
@@ -6112,10 +6112,10 @@
             "language": "HTML",
             "license": null,
             "last_commit": "2025-12-19T06:16:49Z",
-            "open_issues": 465,
+            "open_issues": 464,
             "owner": "thedev-id",
             "repo": "thedev.id",
-            "stars": 1836,
+            "stars": 1835,
             "topics": [
               "developer-tools",
               "dns",
@@ -6142,7 +6142,7 @@
             "id": 32196209,
             "language": "Adblock Filter List",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-24T14:11:36Z",
+            "last_commit": "2026-11-28T05:15:59Z",
             "open_issues": 1,
             "owner": "ABPindo",
             "repo": "indonesianadblockrules",
@@ -6177,7 +6177,7 @@
             "open_issues": 26,
             "owner": "rudi-krsoftware",
             "repo": "open-retail",
-            "stars": 199,
+            "stars": 200,
             "topics": [
               "csharp",
               "dapper",
@@ -6320,7 +6320,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T18:31:25.518Z",
+    "last_updated": "2026-11-28T17:13:57.779Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of amazingly awesome repository created and contributed by Indonesian people.",
@@ -6329,7 +6329,7 @@
       "language": "Jupyter Notebook",
       "license": "CC-BY-4.0",
       "last_commit": "2026-11-10T14:58:13Z",
-      "open_issues": 8,
+      "open_issues": 12,
       "owner": "GitIndonesia",
       "repo": "awesome-indonesia-repo",
       "stars": 773,
