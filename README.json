@@ -19,7 +19,7 @@
             "open_issues": 140,
             "owner": "zetbaitsu",
             "repo": "Compressor",
-            "stars": 7231,
+            "stars": 7233,
             "topics": [
               "android",
               "android-library",
@@ -101,7 +101,7 @@
             "open_issues": 1,
             "owner": "sonnylazuardi",
             "repo": "react-native-nike-running",
-            "stars": 688,
+            "stars": 687,
             "topics": []
           },
           "first_seen": "2026-08-28T20:26:53.003Z"
@@ -725,7 +725,7 @@
             "open_issues": 0,
             "owner": "Kristories",
             "repo": "awesome-guidelines",
-            "stars": 11293,
+            "stars": 11296,
             "topics": [
               "awesome",
               "awesome-guidelines",
@@ -752,7 +752,7 @@
             "id": 96086769,
             "language": "TypeScript",
             "license": "CC-BY-4.0",
-            "last_commit": "2026-11-02T17:23:13Z",
+            "last_commit": "2026-11-29T14:41:01Z",
             "open_issues": 1,
             "owner": "farizdotid",
             "repo": "DAFTAR-API-LOKAL-INDONESIA",
@@ -854,7 +854,7 @@
             "open_issues": 1,
             "owner": "screetsec",
             "repo": "Cybersecurity-Indonesia",
-            "stars": 447,
+            "stars": 448,
             "topics": []
           },
           "first_seen": "2026-08-28T20:26:53.003Z"
@@ -1006,10 +1006,10 @@
             "language": "Python",
             "license": "CC-BY-4.0",
             "last_commit": "2026-11-27T01:01:33Z",
-            "open_issues": 123,
+            "open_issues": 134,
             "owner": "EbookFoundation",
             "repo": "free-programming-books",
-            "stars": 402396,
+            "stars": 402458,
             "topics": [
               "books",
               "education",
@@ -1648,7 +1648,7 @@
             "open_issues": 2,
             "owner": "stisla",
             "repo": "stisla",
-            "stars": 3761,
+            "stars": 3763,
             "topics": [
               "admin",
               "bootstrap",
@@ -1752,7 +1752,7 @@
             "open_issues": 5,
             "owner": "fians",
             "repo": "marka",
-            "stars": 1508,
+            "stars": 1509,
             "topics": []
           },
           "first_seen": "2026-08-28T20:26:53.003Z"
@@ -1925,7 +1925,7 @@
             "open_issues": 117,
             "owner": "go-shiori",
             "repo": "shiori",
-            "stars": 11884,
+            "stars": 11887,
             "topics": [
               "bookmark-manager",
               "command-line",
@@ -2208,8 +2208,8 @@
             "id": 1295447882,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T17:12:42Z",
-            "open_issues": 61,
+            "last_commit": "2026-11-29T17:14:04Z",
+            "open_issues": 60,
             "owner": "NAEOS-foundation",
             "repo": "naeos",
             "stars": 12,
@@ -2461,7 +2461,7 @@
             "open_issues": 14,
             "owner": "ariya",
             "repo": "phantomjs",
-            "stars": 29405,
+            "stars": 29404,
             "topics": [
               "automation",
               "headless",
@@ -2523,7 +2523,7 @@
             "open_issues": 18,
             "owner": "faisalman",
             "repo": "ua-parser-js",
-            "stars": 10219,
+            "stars": 10220,
             "topics": [
               "analytics",
               "bot-detection",
@@ -3258,6 +3258,36 @@
             ]
           },
           "first_seen": "2026-08-28T20:26:53.003Z"
+        },
+        {
+          "node_type": "item",
+          "title": "snap-signature",
+          "description": "Signatures and request headers for SNAP BI (Standar Nasional Open API Pembayaran), Bank Indonesia's open payment API standard, for Node.js.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Tanda tangan dan header SNAP BI (Standar Nasional Open API Pembayaran) untuk Node.js. Signatures and headers for Indonesia's SNAP open payment API.",
+            "homepage": null,
+            "id": 1459092725,
+            "language": "TypeScript",
+            "license": "MIT",
+            "last_commit": "2026-11-28T15:37:16Z",
+            "open_issues": 0,
+            "owner": "FSA-G",
+            "repo": "snap-signature",
+            "stars": 4,
+            "topics": [
+              "bank-indonesia",
+              "indonesia",
+              "nodejs",
+              "open-api",
+              "payment",
+              "signature",
+              "snap-bi",
+              "typescript"
+            ]
+          },
+          "first_seen": "2026-11-29T17:14:39.443Z"
         },
         {
           "node_type": "item",
@@ -5402,7 +5432,7 @@
             "language": "Vim Script",
             "license": "MIT",
             "last_commit": "2024-03-16T18:34:03Z",
-            "open_issues": 1,
+            "open_issues": 0,
             "owner": "dikiaap",
             "repo": "minimalist",
             "stars": 319,
@@ -5505,7 +5535,7 @@
             "id": 1415189260,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-21T19:23:54Z",
+            "last_commit": "2026-11-28T19:24:46Z",
             "open_issues": 4,
             "owner": "ren-zi-fa",
             "repo": "assets-web-downloader",
@@ -5981,6 +6011,38 @@
             ]
           },
           "first_seen": "2026-11-10T16:38:18.920Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Palembang CCTV Streams",
+          "description": "Unofficial auto-updated HLS playlist of Palembang & Sumatra toll public CCTVs with daily health checks, thumbnails, open uptime dataset, and jsDelivr CDN mirror.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "📹 49/50 CCTV Palembang live - HLS auto-update harian (unofficial)",
+            "homepage": null,
+            "id": 1342383683,
+            "language": "Python",
+            "license": "MIT",
+            "last_commit": "2026-11-29T16:38:03Z",
+            "open_issues": 17,
+            "owner": "akuncadangans1tu-beep",
+            "repo": "Palembang-CCTV-Streams",
+            "stars": 1,
+            "topics": [
+              "cctv",
+              "hls",
+              "indonesia",
+              "iptv",
+              "m3u8",
+              "open-data",
+              "palembang",
+              "public-cameras",
+              "sumatera",
+              "webcams"
+            ]
+          },
+          "first_seen": "2026-11-29T17:14:39.443Z"
         }
       ],
       "title": "OSINT"
@@ -6112,10 +6174,10 @@
             "language": "HTML",
             "license": null,
             "last_commit": "2025-12-19T06:16:49Z",
-            "open_issues": 464,
+            "open_issues": 469,
             "owner": "thedev-id",
             "repo": "thedev.id",
-            "stars": 1835,
+            "stars": 1839,
             "topics": [
               "developer-tools",
               "dns",
@@ -6320,7 +6382,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T17:13:57.779Z",
+    "last_updated": "2026-11-29T17:14:39.443Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of amazingly awesome repository created and contributed by Indonesian people.",
@@ -6328,8 +6390,8 @@
       "id": 52785444,
       "language": "Jupyter Notebook",
       "license": "CC-BY-4.0",
-      "last_commit": "2026-11-10T14:58:13Z",
-      "open_issues": 12,
+      "last_commit": "2026-11-29T14:37:55Z",
+      "open_issues": 10,
       "owner": "GitIndonesia",
       "repo": "awesome-indonesia-repo",
       "stars": 773,
@@ -6340,7 +6402,7 @@
         "repository"
       ]
     },
-    "original_repository_sha": "a8d32878d78ed5c382ea4ce01680cee72f74b2a1",
+    "original_repository_sha": "73b20f500a629c822c63c07b3dfcb71e28ebf52c",
     "enhanced_repository": "enhansome/enhansome-indonesia-repo",
     "enhanced_repository_description": null,
     "title": "Awesome Indonesia Repo with stars"
