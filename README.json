@@ -725,7 +725,7 @@
             "open_issues": 0,
             "owner": "Kristories",
             "repo": "awesome-guidelines",
-            "stars": 11298,
+            "stars": 11304,
             "topics": [
               "awesome",
               "awesome-guidelines",
@@ -752,11 +752,11 @@
             "id": 96086769,
             "language": "TypeScript",
             "license": "CC-BY-4.0",
-            "last_commit": "2026-11-29T14:41:01Z",
+            "last_commit": "2026-12-01T14:01:24Z",
             "open_issues": 1,
             "owner": "farizdotid",
             "repo": "DAFTAR-API-LOKAL-INDONESIA",
-            "stars": 5403,
+            "stars": 5405,
             "topics": []
           },
           "first_seen": "2026-08-28T20:26:53.003Z"
@@ -854,7 +854,7 @@
             "open_issues": 1,
             "owner": "screetsec",
             "repo": "Cybersecurity-Indonesia",
-            "stars": 449,
+            "stars": 451,
             "topics": []
           },
           "first_seen": "2026-08-28T20:26:53.003Z"
@@ -1006,10 +1006,10 @@
             "language": "Python",
             "license": "CC-BY-4.0",
             "last_commit": "2026-11-30T19:27:03Z",
-            "open_issues": 142,
+            "open_issues": 148,
             "owner": "EbookFoundation",
             "repo": "free-programming-books",
-            "stars": 402566,
+            "stars": 402984,
             "topics": [
               "books",
               "education",
@@ -1159,7 +1159,7 @@
             "id": 19169655,
             "language": "PHP",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-30T11:15:31Z",
+            "last_commit": "2026-12-01T15:38:45Z",
             "open_issues": 1,
             "owner": "mecha-cms",
             "repo": "mecha",
@@ -1391,7 +1391,7 @@
             "id": 1440350440,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-10-31T00:11:05Z",
+            "last_commit": "2026-12-01T04:56:14Z",
             "open_issues": 8,
             "owner": "khrlanamm",
             "repo": "buku-indonesia",
@@ -1925,7 +1925,7 @@
             "open_issues": 118,
             "owner": "go-shiori",
             "repo": "shiori",
-            "stars": 11888,
+            "stars": 11886,
             "topics": [
               "bookmark-manager",
               "command-line",
@@ -2208,8 +2208,8 @@
             "id": 1295447882,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T17:43:07Z",
-            "open_issues": 62,
+            "last_commit": "2026-12-02T06:06:29Z",
+            "open_issues": 69,
             "owner": "NAEOS-foundation",
             "repo": "naeos",
             "stars": 12,
@@ -2328,7 +2328,7 @@
             "open_issues": 0,
             "owner": "gedex",
             "repo": "unzipall",
-            "stars": 2,
+            "stars": 3,
             "topics": []
           },
           "first_seen": "2026-08-28T20:26:53.003Z"
@@ -2375,7 +2375,7 @@
             "id": 1396921457,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-16T07:32:45Z",
+            "last_commit": "2026-12-02T02:17:08Z",
             "open_issues": 0,
             "owner": "haikalmumtaz233",
             "repo": "nusaindex",
@@ -2461,7 +2461,7 @@
             "open_issues": 14,
             "owner": "ariya",
             "repo": "phantomjs",
-            "stars": 29402,
+            "stars": 29401,
             "topics": [
               "automation",
               "headless",
@@ -2487,7 +2487,7 @@
             "open_issues": 130,
             "owner": "giscus",
             "repo": "giscus",
-            "stars": 12250,
+            "stars": 12254,
             "topics": [
               "blog",
               "comment-system",
@@ -2520,10 +2520,10 @@
             "language": "JavaScript",
             "license": "AGPL-3.0",
             "last_commit": "2026-11-28T05:01:26Z",
-            "open_issues": 18,
+            "open_issues": 19,
             "owner": "faisalman",
             "repo": "ua-parser-js",
-            "stars": 10220,
+            "stars": 10221,
             "topics": [
               "analytics",
               "bot-detection",
@@ -3341,6 +3341,36 @@
         },
         {
           "node_type": "item",
+          "title": "coretax-xml",
+          "description": "Validate output tax invoices (Faktur Pajak Keluaran) and build the XML for import into DJP Coretax. Library and CLI with no dependencies.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Validasi Faktur Pajak Keluaran dan buat XML untuk impor ke Coretax DJP. Pustaka dan CLI tanpa dependensi.",
+            "homepage": null,
+            "id": 1459640180,
+            "language": "TypeScript",
+            "license": "MIT",
+            "last_commit": "2026-11-28T15:37:09Z",
+            "open_issues": 0,
+            "owner": "FSA-G",
+            "repo": "coretax-xml",
+            "stars": 2,
+            "topics": [
+              "coretax",
+              "djp",
+              "efaktur",
+              "faktur-pajak",
+              "indonesia",
+              "pajak",
+              "typescript",
+              "xml"
+            ]
+          },
+          "first_seen": "2026-12-02T06:13:03.460Z"
+        },
+        {
+          "node_type": "item",
           "title": "zakat-mal",
           "description": "Zero-dependency Fiqh-verified Zakat Mal calculation engine for Islamic finance (AAOIFI 35 & BAZNAS).",
           "children": [],
@@ -4130,7 +4160,7 @@
             "open_issues": 18,
             "owner": "endymuhardin",
             "repo": "belajarGit",
-            "stars": 182,
+            "stars": 183,
             "topics": []
           },
           "first_seen": "2026-08-28T20:26:53.003Z"
@@ -4403,7 +4433,7 @@
             "open_issues": 83,
             "owner": "playsms",
             "repo": "playsms",
-            "stars": 895,
+            "stars": 896,
             "topics": [
               "communication",
               "jasmin",
@@ -4465,7 +4495,7 @@
             "open_issues": 39,
             "owner": "laksa19",
             "repo": "mikhmonv3",
-            "stars": 479,
+            "stars": 480,
             "topics": [
               "hotspot",
               "hotspot-user-management",
@@ -5085,7 +5115,7 @@
             "license": null,
             "last_commit": "2016-02-16T06:44:11Z",
             "open_issues": 0,
-            "owner": "rawaludin",
+            "owner": "fix-stuff",
             "repo": "approcket-preproject",
             "stars": 42,
             "topics": []
@@ -5883,7 +5913,7 @@
             "open_issues": 3,
             "owner": "ruyynn",
             "repo": "GhostIntel",
-            "stars": 195,
+            "stars": 196,
             "topics": [
               "awesome-osint",
               "cybersecurity",
@@ -5952,13 +5982,13 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "📹 46/50 CCTV Palembang live - HLS auto-update harian (unofficial)",
+            "description": "📹 48/51 CCTV Palembang live - HLS auto-update harian (unofficial)",
             "homepage": null,
             "id": 1342383683,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-30T20:38:23Z",
-            "open_issues": 36,
+            "last_commit": "2026-12-01T14:36:39Z",
+            "open_issues": 35,
             "owner": "akuncadangans1tu-beep",
             "repo": "Palembang-CCTV-Streams",
             "stars": 2,
@@ -6107,7 +6137,7 @@
             "open_issues": 16,
             "owner": "sastrawi",
             "repo": "sastrawi",
-            "stars": 443,
+            "stars": 444,
             "topics": []
           },
           "first_seen": "2026-08-28T20:26:53.003Z"
@@ -6180,7 +6210,7 @@
             "language": "HTML",
             "license": null,
             "last_commit": "2025-12-19T06:16:49Z",
-            "open_issues": 469,
+            "open_issues": 470,
             "owner": "upsetdev",
             "repo": "thedev.id",
             "stars": 1838,
@@ -6210,11 +6240,11 @@
             "id": 32196209,
             "language": "Adblock Filter List",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T05:15:59Z",
-            "open_issues": 1,
+            "last_commit": "2026-12-01T23:24:10Z",
+            "open_issues": 2,
             "owner": "ABPindo",
             "repo": "indonesianadblockrules",
-            "stars": 248,
+            "stars": 247,
             "topics": [
               "adblock",
               "adblock-list",
@@ -6388,7 +6418,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T21:43:17.009Z",
+    "last_updated": "2026-12-02T06:13:03.460Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of amazingly awesome repository created and contributed by Indonesian people.",
@@ -6396,11 +6426,11 @@
       "id": 52785444,
       "language": "Jupyter Notebook",
       "license": "CC-BY-4.0",
-      "last_commit": "2026-11-29T14:37:55Z",
-      "open_issues": 10,
+      "last_commit": "2026-12-01T13:38:18Z",
+      "open_issues": 9,
       "owner": "GitIndonesia",
       "repo": "awesome-indonesia-repo",
-      "stars": 773,
+      "stars": 772,
       "topics": [
         "awesome-list",
         "hacktoberfest",
@@ -6408,7 +6438,7 @@
         "repository"
       ]
     },
-    "original_repository_sha": "73b20f500a629c822c63c07b3dfcb71e28ebf52c",
+    "original_repository_sha": "83798cfa2732d5f80272272b8ab25b98be48e5c7",
     "enhanced_repository": "enhansome/enhansome-indonesia-repo",
     "enhanced_repository_description": null,
     "title": "Awesome Indonesia Repo with stars"
