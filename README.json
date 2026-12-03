@@ -725,7 +725,7 @@
             "open_issues": 0,
             "owner": "Kristories",
             "repo": "awesome-guidelines",
-            "stars": 11304,
+            "stars": 11307,
             "topics": [
               "awesome",
               "awesome-guidelines",
@@ -756,7 +756,7 @@
             "open_issues": 1,
             "owner": "farizdotid",
             "repo": "DAFTAR-API-LOKAL-INDONESIA",
-            "stars": 5405,
+            "stars": 5406,
             "topics": []
           },
           "first_seen": "2026-08-28T20:26:53.003Z"
@@ -1005,11 +1005,11 @@
             "id": 13491895,
             "language": "Python",
             "license": "CC-BY-4.0",
-            "last_commit": "2026-11-30T19:27:03Z",
-            "open_issues": 148,
+            "last_commit": "2026-12-02T17:03:23Z",
+            "open_issues": 149,
             "owner": "EbookFoundation",
             "repo": "free-programming-books",
-            "stars": 402984,
+            "stars": 403107,
             "topics": [
               "books",
               "education",
@@ -1159,7 +1159,7 @@
             "id": 19169655,
             "language": "PHP",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T15:38:45Z",
+            "last_commit": "2026-12-03T03:44:28Z",
             "open_issues": 1,
             "owner": "mecha-cms",
             "repo": "mecha",
@@ -1371,7 +1371,7 @@
             "open_issues": 26,
             "owner": "edwardsamuel",
             "repo": "Wilayah-Administratif-Indonesia",
-            "stars": 962,
+            "stars": 963,
             "topics": [
               "dataset",
               "indonesia"
@@ -1395,7 +1395,7 @@
             "open_issues": 8,
             "owner": "khrlanamm",
             "repo": "buku-indonesia",
-            "stars": 2,
+            "stars": 3,
             "topics": [
               "api",
               "bahasa-indonesia",
@@ -1697,7 +1697,7 @@
             "open_issues": 17,
             "owner": "zuramai",
             "repo": "mazer",
-            "stars": 3107,
+            "stars": 3109,
             "topics": [
               "admin-dashboard",
               "bootstrap",
@@ -2208,8 +2208,8 @@
             "id": 1295447882,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-02T06:06:29Z",
-            "open_issues": 69,
+            "last_commit": "2026-12-03T10:31:35Z",
+            "open_issues": 74,
             "owner": "NAEOS-foundation",
             "repo": "naeos",
             "stars": 12,
@@ -2487,7 +2487,7 @@
             "open_issues": 130,
             "owner": "giscus",
             "repo": "giscus",
-            "stars": 12254,
+            "stars": 12252,
             "topics": [
               "blog",
               "comment-system",
@@ -2519,11 +2519,11 @@
             "id": 3320710,
             "language": "JavaScript",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-28T05:01:26Z",
+            "last_commit": "2026-12-03T05:46:46Z",
             "open_issues": 19,
             "owner": "faisalman",
             "repo": "ua-parser-js",
-            "stars": 10221,
+            "stars": 10224,
             "topics": [
               "analytics",
               "bot-detection",
@@ -2623,7 +2623,7 @@
             "open_issues": 6,
             "owner": "sonnylazuardi",
             "repo": "colorGPT",
-            "stars": 574,
+            "stars": 573,
             "topics": [
               "color",
               "copy",
@@ -3371,6 +3371,35 @@
         },
         {
           "node_type": "item",
+          "title": "hari-libur",
+          "description": "Indonesian national holidays and cuti bersama (joint leave days) from the SKB 3 Menteri, with working-day arithmetic for JavaScript and TypeScript.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Hari libur nasional dan cuti bersama Indonesia + hitung hari kerja. Indonesian public holidays, joint leave and working-day arithmetic for JS/TS.",
+            "homepage": null,
+            "id": 1459060293,
+            "language": "TypeScript",
+            "license": "MIT",
+            "last_commit": "2026-11-28T15:37:12Z",
+            "open_issues": 0,
+            "owner": "FSA-G",
+            "repo": "hari-libur",
+            "stars": 2,
+            "topics": [
+              "cuti-bersama",
+              "hari-libur",
+              "holidays",
+              "indonesia",
+              "javascript",
+              "typescript",
+              "working-days"
+            ]
+          },
+          "first_seen": "2026-12-03T10:45:25.498Z"
+        },
+        {
+          "node_type": "item",
           "title": "zakat-mal",
           "description": "Zero-dependency Fiqh-verified Zakat Mal calculation engine for Islamic finance (AAOIFI 35 & BAZNAS).",
           "children": [],
@@ -3969,7 +3998,7 @@
             "open_issues": 19,
             "owner": "piharpi",
             "repo": "jekyll-klise",
-            "stars": 1060,
+            "stars": 1061,
             "topics": [
               "blog",
               "gh-pages",
@@ -4110,7 +4139,7 @@
             "open_issues": 51,
             "owner": "novalagung",
             "repo": "dasarpemrogramangolang",
-            "stars": 2657,
+            "stars": 2658,
             "topics": [
               "book",
               "ebook",
@@ -4915,7 +4944,7 @@
             "open_issues": 756,
             "owner": "crocodic-studio",
             "repo": "crudbooster",
-            "stars": 1756,
+            "stars": 1757,
             "topics": [
               "admin-area",
               "admin-panel",
@@ -5601,7 +5630,7 @@
             "open_issues": 0,
             "owner": "IlhamriSKY",
             "repo": "PDDIKTI-kemdikbud-API",
-            "stars": 145,
+            "stars": 147,
             "topics": [
               "api-wrapper",
               "package",
@@ -5982,13 +6011,13 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "📹 48/51 CCTV Palembang live - HLS auto-update harian (unofficial)",
+            "description": "📹 44/51 CCTV Palembang live - HLS auto-update harian (unofficial)",
             "homepage": null,
             "id": 1342383683,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-12-01T14:36:39Z",
-            "open_issues": 35,
+            "last_commit": "2026-12-03T10:36:58Z",
+            "open_issues": 38,
             "owner": "akuncadangans1tu-beep",
             "repo": "Palembang-CCTV-Streams",
             "stars": 2,
@@ -6240,7 +6269,7 @@
             "id": 32196209,
             "language": "Adblock Filter List",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-01T23:24:10Z",
+            "last_commit": "2026-12-02T11:19:55Z",
             "open_issues": 2,
             "owner": "ABPindo",
             "repo": "indonesianadblockrules",
@@ -6418,7 +6447,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T06:13:03.460Z",
+    "last_updated": "2026-12-03T10:45:25.498Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of amazingly awesome repository created and contributed by Indonesian people.",
@@ -6426,8 +6455,8 @@
       "id": 52785444,
       "language": "Jupyter Notebook",
       "license": "CC-BY-4.0",
-      "last_commit": "2026-12-01T13:38:18Z",
-      "open_issues": 9,
+      "last_commit": "2026-12-02T11:14:26Z",
+      "open_issues": 8,
       "owner": "GitIndonesia",
       "repo": "awesome-indonesia-repo",
       "stars": 772,
@@ -6438,7 +6467,7 @@
         "repository"
       ]
     },
-    "original_repository_sha": "83798cfa2732d5f80272272b8ab25b98be48e5c7",
+    "original_repository_sha": "df1fa31d712571ff70eb1f295bf43b9129f4077d",
     "enhanced_repository": "enhansome/enhansome-indonesia-repo",
     "enhanced_repository_description": null,
     "title": "Awesome Indonesia Repo with stars"

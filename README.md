@@ -1,6 +1,6 @@
 # Awesome Indonesia Repo with stars
 
-[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome/) ⭐ 546,118 | 🐛 102 | 📅 2026-09-02
+[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome/) ⭐ 546,783 | 🐛 102 | 📅 2026-09-02
 [![Gitter](https://img.shields.io/:chat-on_gitter-ED2067.svg)](https://gitter.im/GitIndonesia/awesome-indonesia-repo)
 [![Country](https://img.shields.io/badge/country-indonesia-blue.svg)](#)
 
@@ -82,8 +82,8 @@ This list aims to inspire others and hopefully give encouragement for individual
 
 ## Awesome List
 
-* [Awesome Guidelines](https://github.com/Kristories/awesome-guidelines) ⭐ 11,304 | 🐛 0 | 📅 2026-11-28 - A curated list of high-quality coding style conventions and standards.
-* [Daftar API Lokal Indonesia](https://github.com/farizdotid/DAFTAR-API-LOKAL-INDONESIA) ⭐ 5,405 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-01 - List of Indonesian local APIs.
+* [Awesome Guidelines](https://github.com/Kristories/awesome-guidelines) ⭐ 11,307 | 🐛 0 | 📅 2026-11-28 - A curated list of high-quality coding style conventions and standards.
+* [Daftar API Lokal Indonesia](https://github.com/farizdotid/DAFTAR-API-LOKAL-INDONESIA) ⭐ 5,406 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-01 - List of Indonesian local APIs.
 * [Engineering Blogs](https://github.com/sumodirjo/engineering-blogs) ⭐ 1,676 | 🐛 4 | 📅 2026-10-11 - A curated list of engineering blog of startup and enterprise company.
 * [Awesome Indonesia Telegram Groups](https://github.com/hendisantika/List-All-Programming-Telegram-Group) ⭐ 1,496 | 🐛 1 | 🌐 Crystal | 📅 2026-11-14 - Non-exhaustive list of Indonesian Telegram groups focused on programming.
 * [Awesome CodeIgniter](https://github.com/codeigniter-id/awesome-codeigniter) ⭐ 787 | 🐛 3 | 📅 2024-01-01 - A list of awesome CodeIgniter core, helpers, hooks, language, libraries, and third party.
@@ -97,7 +97,7 @@ This list aims to inspire others and hopefully give encouragement for individual
 
 ## Books
 
-* [Free Programming Books Indonesia](https://github.com/EbookFoundation/free-programming-books/blob/master/books/free-programming-books-id.md) ⭐ 402,984 | 🐛 148 | 🌐 Python | 📅 2026-11-30 - Freely available programming books written in Indonesian.
+* [Free Programming Books Indonesia](https://github.com/EbookFoundation/free-programming-books/blob/master/books/free-programming-books-id.md) ⭐ 403,107 | 🐛 149 | 🌐 Python | 📅 2026-12-02 - Freely available programming books written in Indonesian.
 * [Panduan Lengkap Refactoring](https://github.com/zuramai/refactoring) ⭐ 99 | 🐛 0 | 🌐 Vue | 📅 2024-06-21 - Kumpulan metode refactoring dan cara mengatasi code smells yang berpotensi mengurangi maintainability pada sebuah software.
 * [Buku Git](https://github.com/endymuhardin/buku-git) ⭐ 73 | 🐛 8 | 🌐 TeX | 📅 2020-10-06 - Buku *Version Control* menggunakan `Git`.
 * [E-Library MDC](https://github.com/MuhammadiyahDeveloperClub/E-Library) ⭐ 15 | 🐛 0 | 📅 2020-10-03 - *E-library* yang berisi kumpulan *E-book* tentang dunia IT.
@@ -110,7 +110,7 @@ This list aims to inspire others and hopefully give encouragement for individual
 ## Content Management System
 
 * [HTMLy](https://github.com/danpros/htmly) ⭐ 1,370 | 🐛 56 | 🌐 PHP | 📅 2026-01-25 - HTMLy is a database-less or flat-file blogging platform prioritizing simplicity and speed written in PHP.
-* [Mecha CMS](https://github.com/mecha-cms/mecha) ⭐ 187 | 🐛 1 | 🌐 PHP | 📅 2026-12-01 - Mecha is a flat-file content management system that carries the concept of minimalism.
+* [Mecha CMS](https://github.com/mecha-cms/mecha) ⭐ 187 | 🐛 1 | 🌐 PHP | 📅 2026-12-03 - Mecha is a flat-file content management system that carries the concept of minimalism.
 * [Pusaka CMS](https://github.com/codepolitanlab/pusakacms) ⭐ 70 | 🐛 9 | 🌐 PHP | 📅 2017-08-17 - File-based CMS build with CodeIgniter Framework.
 * [Lentera](https://github.com/laravel-indonesia/lentera) ⭐ 44 | 🐛 41 | 🌐 CSS | 📅 2021-06-25 - Indonesian Learning Management System (LMS).
 * [PopojiCMS](https://github.com/PopojiCMS/PopojiCMS) ⭐ 43 | 🐛 5 | 🌐 PHP | 📅 2020-10-03 - Buat Sendiri Rasa Webmu.
@@ -124,8 +124,8 @@ This list aims to inspire others and hopefully give encouragement for individual
 
 ## Databases
 
-* [Wilayah Administratif Indonesia](https://github.com/edwardsamuel/Wilayah-Administratif-Indonesia) ⭐ 962 | 🐛 26 | 🌐 Python | 📅 2022-04-11 - Data Provinsi, Kota/Kabupaten, Kecamatan, dan Kelurahan/Desa di Indonesia.
-* [Buku Indonesia](https://github.com/khrlanamm/buku-indonesia) ⭐ 2 | 🐛 8 | 🌐 TypeScript | 📅 2026-12-01 - Data terbuka buku Indonesia, dengan API JSON statis dan unduhan CSV, JSON, dan SQLite.
+* [Wilayah Administratif Indonesia](https://github.com/edwardsamuel/Wilayah-Administratif-Indonesia) ⭐ 963 | 🐛 26 | 🌐 Python | 📅 2022-04-11 - Data Provinsi, Kota/Kabupaten, Kecamatan, dan Kelurahan/Desa di Indonesia.
+* [Buku Indonesia](https://github.com/khrlanamm/buku-indonesia) ⭐ 3 | 🐛 8 | 🌐 TypeScript | 📅 2026-12-01 - Data terbuka buku Indonesia, dengan API JSON statis dan unduhan CSV, JSON, dan SQLite.
 * [Qur'an dan Terjemah](https://github.com/fikimaul/get-data-quran-kemenag) ⭐ 1 | 🐛 0 | 🌐 PHP | 📅 2020-05-29 - Data Qur'an dan terjemah bahasa indonesia dari Kemenag.
 
 ## Frameworks
@@ -143,7 +143,7 @@ This list aims to inspire others and hopefully give encouragement for individual
 
 * [Stisla](https://github.com/stisla/stisla) ⭐ 3,763 | 🐛 2 | 🌐 CSS | 📅 2026-10-21 - A free Bootstrap admin template which helps speed up your project and design your own dashboard UI.
 * [Waves](https://github.com/fians/Waves) ⭐ 3,454 | 🐛 38 | 🌐 JavaScript | 📅 2022-12-11 - Click effect inspired by Google's Material Design.
-* [Mazer](https://github.com/zuramai/mazer) ⭐ 3,107 | 🐛 17 | 🌐 HTML | 📅 2025-08-05 - Clean, Elegant, and Free Bootstrap 5 Admin Dashboard Template
+* [Mazer](https://github.com/zuramai/mazer) ⭐ 3,109 | 🐛 17 | 🌐 HTML | 📅 2025-08-05 - Clean, Elegant, and Free Bootstrap 5 Admin Dashboard Template
 * [Bootstrap Markdown](https://github.com/toopay/bootstrap-markdown) ⭐ 1,970 | 🐛 90 | 🌐 JavaScript | 📅 2022-06-24 - Bootstrap plugin for markdown editing.
 * [Marka](https://github.com/fians/marka) ⭐ 1,509 | 🐛 5 | 🌐 CSS | 📅 2015-10-25 - Beautiful transformable icons built for the web.
 * [React Komik](https://github.com/sonnylazuardi/react-komik) ⭐ 375 | 🐛 0 | 🌐 JavaScript | 📅 2017-10-28 - ReactJS based comic strip creator using fabric.js canvas rendering.
@@ -169,7 +169,7 @@ This list aims to inspire others and hopefully give encouragement for individual
 * [PHC Crypto](https://github.com/aldy505/phc-crypto) ⭐ 27 | 🐛 0 | 🌐 Go | 📅 2024-06-27 - Password hashing algorithm based on PHC standard, inspired by Upash package from Node.js.
 * [Godong](https://github.com/novalagung/godong) ⚠️ Archived - Easiest dynamic http route handler for golang
 * [Excel2Json](https://github.com/FerdinaKusumah/excel2json) ⚠️ Archived - Convert your excel or excel datasource to json easily.
-* [NAEOS](https://github.com/NAEOS-foundation/naeos) ⭐ 12 | 🐛 69 | 🌐 Go | 📅 2026-12-02 - Declarative platform engineering system: transforms specifications into validated multi-language project structures.
+* [NAEOS](https://github.com/NAEOS-foundation/naeos) ⭐ 12 | 🐛 74 | 🌐 Go | 📅 2026-12-03 - Declarative platform engineering system: transforms specifications into validated multi-language project structures.
 * [HiberSunda](https://github.com/hiberin/hibersunda) ⭐ 8 | 🐛 0 | 🌐 Go | 📅 2026-06-21 - The API to learn Undak Usuk Basa in Sundanese language.
 * [Imaginative Go](https://github.com/sonyarianto/imaginative-go) ⚠️ Archived - Web to learn Go.
 * [GoTral](https://github.com/codenoid/GoTral) ⭐ 4 | 🐛 1 | 🌐 Go | 📅 2019-12-10 - Go cenTralized config, for distributed software.
@@ -190,12 +190,12 @@ This list aims to inspire others and hopefully give encouragement for individual
 ## JavaScript
 
 * [PhantomJS](https://github.com/ariya/phantomjs) ⚠️ Archived - Scriptable Headless WebKit.
-* [giscus](https://github.com/giscus/giscus) ⭐ 12,254 | 🐛 130 | 🌐 TypeScript | 📅 2026-05-26 - A comments system for any site, static or dynamic, powered by GitHub Discussions.
-* [UAParser.js](https://github.com/faisalman/ua-parser-js) ⭐ 10,221 | 🐛 19 | 🌐 JavaScript | 📅 2026-11-28 - Lightweight JavaScript-based User-Agent string parser.
+* [giscus](https://github.com/giscus/giscus) ⭐ 12,252 | 🐛 130 | 🌐 TypeScript | 📅 2026-05-26 - A comments system for any site, static or dynamic, powered by GitHub Discussions.
+* [UAParser.js](https://github.com/faisalman/ua-parser-js) ⭐ 10,224 | 🐛 19 | 🌐 JavaScript | 📅 2026-12-03 - Lightweight JavaScript-based User-Agent string parser.
 * [Esprima](https://github.com/jquery/esprima) ⭐ 7,138 | 🐛 163 | 🌐 TypeScript | 📅 2023-04-16 - ECMAScript parsing infrastructure for multipurpose analysis.
 * [Kinetic](https://github.com/ariya/kinetic) ⚠️ Archived - Kinetic Scrolling with JavaScript.
 * [JVFloat.js](https://github.com/maman/JVFloat.js) ⭐ 654 | 🐛 8 | 🌐 JavaScript | 📅 2015-07-23 - jQuery / Zepto plugin to emulate Matt D. Smith's floating placeholder text.
-* [Color Copy Paste](https://github.com/sonnylazuardi/color-copy-paste) ⭐ 574 | 🐛 6 | 🌐 TypeScript | 📅 2023-11-01 - Figma plugin copy & paste color directly from your phone's camera to design plugins.
+* [Color Copy Paste](https://github.com/sonnylazuardi/color-copy-paste) ⭐ 573 | 🐛 6 | 🌐 TypeScript | 📅 2023-11-01 - Figma plugin copy & paste color directly from your phone's camera to design plugins.
 * [cra-universal](https://github.com/antonybudianto/cra-universal) ⭐ 424 | 🐛 12 | 🌐 JavaScript | 📅 2022-09-26 - Create React App companion for universal app. No eject, zero config, full HMR, and more.
 * [Meteoris2](https://github.com/radiegtya/meteoris2) ⭐ 242 | 🐛 31 | 🌐 JavaScript | 📅 2015-10-26 - Realtime JavaScript Boilerplate base on MeteorJS Framework.
 * [jQuery Calx](https://github.com/xsanisty/jquery-calx) ⭐ 198 | 🐛 35 | 🌐 JavaScript | 📅 2026-08-05 - jQuery plugin for creating formula-based calculation.
@@ -223,6 +223,7 @@ This list aims to inspire others and hopefully give encouragement for individual
 * [Disgrow](https://github.com/sinkaroid/disgrow) ⭐ 3 | 🐛 0 | 🌐 TypeScript | 📅 2023-01-17 - A growth increments for your Discord bots.
 * [SFDatabase-js](https://github.com/ScarletsFiction/SFDatabase-js) ⭐ 2 | 🐛 0 | 🌐 JavaScript | 📅 2023-07-07 - A database library for Browser and Node.js.
 * [coretax-xml](https://github.com/FSA-G/coretax-xml) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-28 - Validate output tax invoices (Faktur Pajak Keluaran) and build the XML for import into DJP Coretax. Library and CLI with no dependencies.
+* [hari-libur](https://github.com/FSA-G/hari-libur) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-28 - Indonesian national holidays and cuti bersama (joint leave days) from the SKB 3 Menteri, with working-day arithmetic for JavaScript and TypeScript.
 * [zakat-mal](https://github.com/codesbykhairannoor/zakat-mal) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-31 - Zero-dependency Fiqh-verified Zakat Mal calculation engine for Islamic finance (AAOIFI 35 & BAZNAS).
 * [Serberries](https://github.com/ScarletsFiction/Serberries) ⭐ 1 | 🐛 0 | 🌐 JavaScript | 📅 2020-01-05 - Node.js live webserver that able to reload your script when running.
 * [SFFileSystem](https://github.com/ScarletsFiction/SFFileSystem) ⭐ 1 | 🐛 0 | 🌐 JavaScript | 📅 2018-12-17 - A filesystem library for saving files inside the browser storage.
@@ -273,7 +274,7 @@ This list aims to inspire others and hopefully give encouragement for individual
 
 ## Jekyll Theme
 
-* [Jekyll Klisé](https://github.com/piharpi/jekyll-klise) ⭐ 1,060 | 🐛 19 | 🌐 SCSS | 📅 2026-10-25 - Theme for running a personal site or blog, light and dark mode support.
+* [Jekyll Klisé](https://github.com/piharpi/jekyll-klise) ⭐ 1,061 | 🐛 19 | 🌐 SCSS | 📅 2026-10-25 - Theme for running a personal site or blog, light and dark mode support.
 * [Stack Problem](https://github.com/agusmakmun/agusmakmun.github.io) ⭐ 444 | 🐛 1 | 🌐 CSS | 📅 2026-11-23 - Free and open-source Jekyll theme.
 * [Mangan](https://github.com/dikiaap/mangan) ⭐ 49 | 🐛 0 | 🌐 SCSS | 📅 2024-01-07 - Geek theme for Jekyll.
 * [Jekyll Starter Blog](https://github.com/sutanlab/jekyll-starter-blog) ⭐ 15 | 🐛 12 | 🌐 HTML | 📅 2026-06-24 - Awesome and Beautiful Jekyll Starter kit.
@@ -281,7 +282,7 @@ This list aims to inspire others and hopefully give encouragement for individual
 
 ## Learn
 
-* [Basic Go](https://github.com/novalagung/dasarpemrogramangolang) ⭐ 2,657 | 🐛 51 | 🌐 Go | 📅 2026-10-29 - Best E-Book Learn Go in Bahasa.
+* [Basic Go](https://github.com/novalagung/dasarpemrogramangolang) ⭐ 2,658 | 🐛 51 | 🌐 Go | 📅 2026-10-29 - Best E-Book Learn Go in Bahasa.
 * [PUEBI Daring](https://github.com/ivanlanin/puebi) ⭐ 194 | 🐛 4 | 📅 2023-05-11 - PUEBI Daring adalah versi web ramah gawai dari PUEBI Permendikbud 50/2015.
 * [Belajar Git](https://github.com/endymuhardin/belajarGit) ⭐ 183 | 🐛 18 | 📅 2023-10-02 - Tutorial Git dalam Bahasa Indonesia.
 * [Docs vuejs id](https://github.com/vuejs-id/docs) ⭐ 147 | 🐛 6 | 🌐 JavaScript | 📅 2024-07-02 - Dokumentasi Vue.js Bahasa Indonesia.
@@ -386,7 +387,7 @@ This list aims to inspire others and hopefully give encouragement for individual
 
 ## Python
 
-* [PDDIKTI.kemdikbud](https://github.com/IlhamriSKY/PDDIKTI-kemdikbud-API) ⭐ 145 | 🐛 0 | 🌐 Python | 📅 2026-11-09 - Unofficial pddikti kemdikbud API Wrapper.
+* [PDDIKTI.kemdikbud](https://github.com/IlhamriSKY/PDDIKTI-kemdikbud-API) ⭐ 147 | 🐛 0 | 🌐 Python | 📅 2026-11-09 - Unofficial pddikti kemdikbud API Wrapper.
 * [HSR](https://github.com/pyk/hsr) ⭐ 110 | 🐛 0 | 🌐 Python | 📅 2020-04-20 - Hand signals recognition using Convolutional Neural Network implemented in TensorFlow.
 * [KBBI Python](https://github.com/laymonage/kbbi-python) ⭐ 86 | 🐛 1 | 🌐 Python | 📅 2023-09-12 - Modul Python untuk mengambil entri sebuah kata/frase dalam KBBI Daring.
 * [Tomoe](https://github.com/sinkaroid/tomoe) ⭐ 41 | 🐛 2 | 🌐 Rust | 📅 2026-08-28 - A reliable doujinshi downloader for mankind.
@@ -413,7 +414,7 @@ This list aims to inspire others and hopefully give encouragement for individual
 * [Belati](https://github.com/aancw/Belati) ⚠️ Archived - Collecting Public Data & Public Document from Website.
 * [GhostIntel](https://github.com/ruyynn/GhostIntel) ⭐ 196 | 🐛 3 | 🌐 HTML | 📅 2026-08-03 - OSINT & Recon tool by Indonesian developer. Beginner-friendly, open-source, and actively maintained.
 * [SanderShield](https://github.com/aleksandergrambelik-png/SanderShield) ⭐ 3 | 🐛 0 | 🌐 Java | 📅 2026-11-20 - A 30KB zero-dependency Mobile Security Suite built on Termux. Features: Port Scanner, CVE Checker, Anti-Tracker, and GPS Guard.
-* [Palembang CCTV Streams](https://github.com/akuncadangans1tu-beep/Palembang-CCTV-Streams) ⭐ 2 | 🐛 35 | 🌐 Python | 📅 2026-12-01 - Unofficial auto-updated HLS playlist of Palembang & Sumatra toll public CCTVs with daily health checks, thumbnails, open uptime dataset, and jsDelivr CDN mirror.
+* [Palembang CCTV Streams](https://github.com/akuncadangans1tu-beep/Palembang-CCTV-Streams) ⭐ 2 | 🐛 38 | 🌐 Python | 📅 2026-12-03 - Unofficial auto-updated HLS playlist of Palembang & Sumatra toll public CCTVs with daily health checks, thumbnails, open uptime dataset, and jsDelivr CDN mirror.
 * [SanderHexDump](https://github.com/aleksandergrambelik-png/SanderHexDump) ⭐ 1 | 🐛 0 | 🌐 Java | 📅 2026-11-01 - A lightweight native Hex Editor & Reverse Engineering tool for Android. 100% Java, no Gradle, with color-highlighted Hex/ASCII view.
 * [SanderDeflect](https://github.com/aleksandergrambelik-png/SanderDeflect/releases/tag/v1.0.1.0) ⭐ 1 | 🐛 0 | 🌐 Java | 📅 2026-11-20 - Standalone Android Defense Dashboard APK (Zero Dependency, No Root). Features Math Challenge access gate, Recon, Decoy HTML, Tarpit, Sinkhole JSON logging, and Payload Mirroring.
 
@@ -428,7 +429,7 @@ This list aims to inspire others and hopefully give encouragement for individual
 ## Miscellaneous
 
 * [thedev.id](https://github.com/fransallen/thedev.id) ⭐ 1,838 | 🐛 470 | 🌐 HTML | 📅 2025-12-19 - An identity for developers on the web. (Subdomain)
-* [Indonesian AdBlock Rules](https://github.com/ABPindo/indonesianadblockrules) ⭐ 247 | 🐛 2 | 🌐 Adblock Filter List | 📅 2026-12-01 - Compiled ABP rules to block various ads in Indonesian based site.
+* [Indonesian AdBlock Rules](https://github.com/ABPindo/indonesianadblockrules) ⭐ 247 | 🐛 2 | 🌐 Adblock Filter List | 📅 2026-12-02 - Compiled ABP rules to block various ads in Indonesian based site.
 * [OpenRetail](https://github.com/rudi-krsoftware/open-retail) ⭐ 200 | 🐛 26 | 🌐 C# | 📅 2023-04-17 - Perangkat lunak open source yang dikembangkan khusus untuk bidang usaha ritel, grosir, toko bangunan, toko komputer, toko buku, counter hp, pos, point of sale, kasir dan bidang usaha lainnya yang sejenis.
 * [Peta Indonesia GeoJSON](https://github.com/ans-4175/peta-indonesia-geojson) ⭐ 82 | 🐛 0 | 📅 2026-08-09 - Provincial GeoJSON data for Indonesia. Useful for making choropleth visualizations for Data Science projects. (by [ans-4175](https://github.com/ans-4175))
 * [merahputih.moe](https://github.com/ScathachGrip/merahputih.moe) ⭐ 39 | 🐛 2 | 🌐 TypeScript | 📅 2024-06-07 - 📦 Pretty and moe subdomains to host your weeb project.
@@ -496,4 +497,4 @@ Please see [CONTRIBUTING](CONTRIBUTING.md) for details. This project exists than
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-03._
